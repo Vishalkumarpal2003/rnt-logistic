@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="16" fill="#F0FDF4"/>
+  <rect x="82" y="135" width="120" height="72" rx="10" fill="#FFFFFF" stroke="#16A34A" stroke-width="3"/>
+  <rect x="82" y="135" width="44" height="72" rx="8" fill="#2563EB"/>
+  <text x="160" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="13" fill="#15803D">DUST-FREE</text>
+  <circle cx="272" cy="170" r="46" fill="#3B82F6"/>
+  <circle cx="272" cy="170" r="30" fill="#EFF6FF"/>
+  <rect x="266" y="148" width="12" height="44" rx="2" fill="#1E293B"/>
+  <text x="200" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#166534">ERASERS &amp; SHARPENERS</text>
+</svg>

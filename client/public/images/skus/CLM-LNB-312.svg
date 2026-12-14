@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="408" rx="190" ry="22" fill="#0f172a" opacity="0.08"/>
+  
+    <g filter="url(#sh)">
+      <rect x="175" y="110" width="250" height="275" rx="8" fill="#0f766e"/>
+      <rect x="195" y="92" width="250" height="275" rx="8" fill="#047857"/>
+      <rect x="215" y="74" width="250" height="275" rx="8" fill="#ea580c"/>
+      <rect x="215" y="74" width="24" height="275" rx="4" fill="#9a3412"/>
+      <rect x="260" y="128" width="175" height="90" rx="8" fill="#ffffff"/>
+      <text x="347" y="164" font-family="Arial,sans-serif" font-size="19" font-weight="800" fill="#9a3412" text-anchor="middle">JUMBO BOOK</text>
+      <text x="347" y="192" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0f766e" text-anchor="middle">312 PAGES • KING</text>
+    </g>
+  <rect x="28" y="24" rx="14" ry="14" width="175" height="30" fill="#c2410c" opacity="0.92"/>
+  <text x="115" y="44" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">CLASSMATE • 312P</text>
+</svg>

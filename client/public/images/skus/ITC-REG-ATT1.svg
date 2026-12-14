@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="100%" stop-color="#cffafe"/>
+    </linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="408" rx="190" ry="22" fill="#0f172a" opacity="0.08"/>
+  
+    <g filter="url(#sh)">
+      <rect x="145" y="95" width="350" height="280" rx="8" fill="#0f766e"/>
+      <rect x="162" y="110" width="316" height="250" rx="4" fill="#ffffff"/>
+      <text x="320" y="146" font-family="Arial,sans-serif" font-size="16" font-weight="800" fill="#0f766e" text-anchor="middle">ATTENDANCE REGISTER</text>
+      <line x1="180" y1="170" x2="460" y2="170" stroke="#cbd5e1" stroke-width="2"/><line x1="180" y1="196" x2="460" y2="196" stroke="#cbd5e1" stroke-width="2"/><line x1="180" y1="222" x2="460" y2="222" stroke="#cbd5e1" stroke-width="2"/><line x1="180" y1="248" x2="460" y2="248" stroke="#cbd5e1" stroke-width="2"/><line x1="180" y1="274" x2="460" y2="274" stroke="#cbd5e1" stroke-width="2"/><line x1="180" y1="300" x2="460" y2="300" stroke="#cbd5e1" stroke-width="2"/><line x1="180" y1="326" x2="460" y2="326" stroke="#cbd5e1" stroke-width="2"/>
+      <line x1="210" y1="168" x2="210" y2="335" stroke="#99f6e4" stroke-width="2"/><line x1="242" y1="168" x2="242" y2="335" stroke="#99f6e4" stroke-width="2"/><line x1="274" y1="168" x2="274" y2="335" stroke="#99f6e4" stroke-width="2"/><line x1="306" y1="168" x2="306" y2="335" stroke="#99f6e4" stroke-width="2"/><line x1="338" y1="168" x2="338" y2="335" stroke="#99f6e4" stroke-width="2"/><line x1="370" y1="168" x2="370" y2="335" stroke="#99f6e4" stroke-width="2"/><line x1="402" y1="168" x2="402" y2="335" stroke="#99f6e4" stroke-width="2"/><line x1="434" y1="168" x2="434" y2="335" stroke="#99f6e4" stroke-width="2"/>
+    </g>
+  <rect x="28" y="24" rx="14" ry="14" width="175" height="30" fill="#0f766e" opacity="0.92"/>
+  <text x="115" y="44" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">ATTENDANCE • 192P</text>
+</svg>

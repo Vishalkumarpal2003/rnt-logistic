@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="16" fill="#F8FAFC"/>
+  <rect x="115" y="44" width="170" height="232" rx="12" fill="#0F172A"/>
+  <rect x="262" y="44" width="8" height="232" fill="#3B82F6"/>
+  <rect x="135" y="80" width="108" height="44" rx="4" fill="#1E293B" stroke="#475569"/>
+  <text x="189" y="101" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="13" fill="#F8FAFC">PAPERKRAFT</text>
+  <text x="189" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#94A3B8">SIGNATURE A5 DIARY</text>
+  <rect x="185" y="250" width="16" height="40" fill="#EF4444"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="408" rx="190" ry="22" fill="#0f172a" opacity="0.08"/>
+  
+    <g filter="url(#sh)">
+      <rect x="135" y="110" width="370" height="240" rx="18" fill="#1e293b"/>
+      <rect x="148" y="122" width="344" height="216" rx="12" fill="#334155"/>
+      <rect x="165" y="285" width="310" height="32" rx="4" fill="#f8fafc"/>
+      <line x1="180" y1="285" x2="180" y2="298" stroke="#0f172a" stroke-width="2"/><line x1="200" y1="285" x2="200" y2="298" stroke="#0f172a" stroke-width="2"/><line x1="220" y1="285" x2="220" y2="298" stroke="#0f172a" stroke-width="2"/><line x1="240" y1="285" x2="240" y2="298" stroke="#0f172a" stroke-width="2"/><line x1="260" y1="285" x2="260" y2="298" stroke="#0f172a" stroke-width="2"/><line x1="280" y1="285" x2="280" y2="298" stroke="#0f172a" stroke-width="2"/><line x1="300" y1="285" x2="300" y2="298" stroke="#0f172a" stroke-width="2"/><line x1="320" y1="285" x2="320" y2="298" stroke="#0f172a" stroke-width="2"/><line x1="340" y1="285" x2="340" y2="298" stroke="#0f172a" stroke-width="2"/><line x1="360" y1="285" x2="360" y2="298" stroke="#0f172a" stroke-width="2"/><line x1="380" y1="285" x2="380" y2="298" stroke="#0f172a" stroke-width="2"/><line x1="400" y1="285" x2="400" y2="298" stroke="#0f172a" stroke-width="2"/><line x1="420" y1="285" x2="420" y2="298" stroke="#0f172a" stroke-width="2"/><line x1="440" y1="285" x2="440" y2="298" stroke="#0f172a" stroke-width="2"/><line x1="460" y1="285" x2="460" y2="298" stroke="#0f172a" stroke-width="2"/>
+      <path d="M235 145 L205 262 M235 145 L265 262" stroke="#facc15" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="235" cy="145" r="12" fill="#94a3b8"/>
+      <path d="M315 262 A55 55 0 0 1 425 262 Z" fill="#38bdf8" opacity="0.85"/>
+      <polygon points="400,145 470,225 400,225" fill="#fb923c" opacity="0.9"/>
+    </g>
+  <rect x="28" y="24" rx="14" ry="14" width="175" height="30" fill="#1e293b" opacity="0.92"/>
+  <text x="115" y="44" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">ASTEROID GEOMETRY</text>
+</svg>

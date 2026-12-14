@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="408" rx="190" ry="22" fill="#0f172a" opacity="0.08"/>
+  
+    <g filter="url(#sh)">
+      <rect x="210" y="75" width="230" height="315" rx="10" fill="#1d4ed8"/>
+      <rect x="224" y="83" width="212" height="299" rx="6" fill="#2563eb"/>
+      <rect x="206" y="75" width="22" height="315" rx="4" fill="#1e3a8a"/>
+      <rect x="255" y="130" width="150" height="82" rx="8" fill="#ffffff" opacity="0.95"/>
+      <text x="330" y="164" font-family="Arial,sans-serif" font-size="19" font-weight="800" fill="#1e3a8a" text-anchor="middle">LONG BOOK</text>
+      <text x="330" y="190" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#ea580c" text-anchor="middle">172 PAGES</text>
+      <circle cx="385" cy="318" r="34" fill="#facc15" opacity="0.9"/>
+      <path d="M250 265 H360 M250 285 H335" stroke="#bfdbfe" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  <rect x="28" y="24" rx="14" ry="14" width="175" height="30" fill="#1d4ed8" opacity="0.92"/>
+  <text x="115" y="44" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">CLASSMATE • 172P</text>
+</svg>

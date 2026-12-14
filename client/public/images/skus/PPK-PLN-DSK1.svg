@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#fed7aa"/>
+    </linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="408" rx="190" ry="22" fill="#0f172a" opacity="0.08"/>
+  
+    <g filter="url(#sh)">
+      <rect x="135" y="95" width="370" height="275" rx="12" fill="#431407"/>
+      <rect x="150" y="108" width="165" height="249" rx="4" fill="#fffbeb"/>
+      <rect x="325" y="108" width="165" height="249" rx="4" fill="#fef3c7"/>
+      <text x="232" y="155" font-family="Arial,sans-serif" font-size="16" font-weight="800" fill="#7c2d12" text-anchor="middle">DESK PLANNER</text>
+      <line x1="170" y1="185" x2="295" y2="185" stroke="#d97706" stroke-width="2" opacity="0.45"/><line x1="170" y1="209" x2="295" y2="209" stroke="#d97706" stroke-width="2" opacity="0.45"/><line x1="170" y1="233" x2="295" y2="233" stroke="#d97706" stroke-width="2" opacity="0.45"/><line x1="170" y1="257" x2="295" y2="257" stroke="#d97706" stroke-width="2" opacity="0.45"/><line x1="170" y1="281" x2="295" y2="281" stroke="#d97706" stroke-width="2" opacity="0.45"/><line x1="170" y1="305" x2="295" y2="305" stroke="#d97706" stroke-width="2" opacity="0.45"/>
+      <line x1="345" y1="185" x2="470" y2="185" stroke="#d97706" stroke-width="2" opacity="0.45"/><line x1="345" y1="209" x2="470" y2="209" stroke="#d97706" stroke-width="2" opacity="0.45"/><line x1="345" y1="233" x2="470" y2="233" stroke="#d97706" stroke-width="2" opacity="0.45"/><line x1="345" y1="257" x2="470" y2="257" stroke="#d97706" stroke-width="2" opacity="0.45"/><line x1="345" y1="281" x2="470" y2="281" stroke="#d97706" stroke-width="2" opacity="0.45"/><line x1="345" y1="305" x2="470" y2="305" stroke="#d97706" stroke-width="2" opacity="0.45"/>
+      <path d="M312 108 V385 L322 370 L332 385 V108 Z" fill="#b45309"/>
+    </g>
+  <rect x="28" y="24" rx="14" ry="14" width="175" height="30" fill="#7c2d12" opacity="0.92"/>
+  <text x="115" y="44" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">EXECUTIVE PLANNER</text>
+</svg>

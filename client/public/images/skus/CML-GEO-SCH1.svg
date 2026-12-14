@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef2f2"/>
+      <stop offset="100%" stop-color="#fee2e2"/>
+    </linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="408" rx="190" ry="22" fill="#0f172a" opacity="0.08"/>
+  
+    <g filter="url(#sh)">
+      <rect x="135" y="115" width="370" height="235" rx="16" fill="#b91c1c"/>
+      <rect x="150" y="130" width="340" height="205" rx="10" fill="#fef2f2"/>
+      <path d="M230 150 L205 265 M230 150 L255 265" stroke="#991b1b" stroke-width="7" stroke-linecap="round"/>
+      <rect x="175" y="285" width="290" height="28" rx="4" fill="#ffffff" stroke="#fca5a5" stroke-width="2"/>
+      <polygon points="355,155 440,245 355,245" fill="#dc2626" opacity="0.8"/>
+      <path d="M285 245 A45 45 0 0 1 375 245 Z" fill="#f59e0b" opacity="0.8"/>
+    </g>
+  <rect x="28" y="24" rx="14" ry="14" width="175" height="30" fill="#b91c1c" opacity="0.92"/>
+  <text x="115" y="44" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">SCHOLAR GEOMETRY</text>
+</svg>

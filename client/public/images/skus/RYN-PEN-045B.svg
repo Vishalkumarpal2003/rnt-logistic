@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="408" rx="190" ry="22" fill="#0f172a" opacity="0.08"/>
+  
+    <g filter="url(#sh)">
+      <g transform="translate(245, 235) rotate(-20)">
+        <rect x="-8" y="-115" width="16" height="225" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+        <rect x="-8" y="-115" width="16" height="58" rx="4" fill="#1d4ed8"/>
+        <polygon points="-5,110 5,110 0,130" fill="#1e3a8a"/>
+      </g><g transform="translate(295, 235) rotate(-7)">
+        <rect x="-8" y="-115" width="16" height="225" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+        <rect x="-8" y="-115" width="16" height="58" rx="4" fill="#1d4ed8"/>
+        <polygon points="-5,110 5,110 0,130" fill="#1e3a8a"/>
+      </g><g transform="translate(345, 235) rotate(7)">
+        <rect x="-8" y="-115" width="16" height="225" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+        <rect x="-8" y="-115" width="16" height="58" rx="4" fill="#1d4ed8"/>
+        <polygon points="-5,110 5,110 0,130" fill="#1e3a8a"/>
+      </g><g transform="translate(395, 235) rotate(20)">
+        <rect x="-8" y="-115" width="16" height="225" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+        <rect x="-8" y="-115" width="16" height="58" rx="4" fill="#1d4ed8"/>
+        <polygon points="-5,110 5,110 0,130" fill="#1e3a8a"/>
+      </g>
+    </g>
+  <rect x="28" y="24" rx="14" ry="14" width="175" height="30" fill="#1d4ed8" opacity="0.92"/>
+  <text x="115" y="44" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">REYNOLDS 045</text>
+</svg>

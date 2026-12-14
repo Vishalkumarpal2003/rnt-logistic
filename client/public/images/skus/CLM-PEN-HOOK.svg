@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="408" rx="190" ry="22" fill="#0f172a" opacity="0.08"/>
+  
+    <g filter="url(#sh)">
+      <rect x="215" y="145" width="210" height="230" rx="22" fill="#ffffff" opacity="0.88" stroke="#94a3b8" stroke-width="3"/>
+      <rect x="208" y="130" width="224" height="28" rx="8" fill="#0284c7"/>
+      <g transform="translate(260, 145) rotate(-18)"><rect x="-6" y="-65" width="12" height="140" rx="4" fill="#1d4ed8"/><rect x="-6" y="-65" width="12" height="28" rx="3" fill="#38bdf8"/></g><g transform="translate(288, 145) rotate(-9)"><rect x="-6" y="-65" width="12" height="140" rx="4" fill="#0f172a"/><rect x="-6" y="-65" width="12" height="28" rx="3" fill="#38bdf8"/></g><g transform="translate(316, 145) rotate(0)"><rect x="-6" y="-65" width="12" height="140" rx="4" fill="#1d4ed8"/><rect x="-6" y="-65" width="12" height="28" rx="3" fill="#38bdf8"/></g><g transform="translate(344, 145) rotate(9)"><rect x="-6" y="-65" width="12" height="140" rx="4" fill="#0f172a"/><rect x="-6" y="-65" width="12" height="28" rx="3" fill="#38bdf8"/></g><g transform="translate(372, 145) rotate(18)"><rect x="-6" y="-65" width="12" height="140" rx="4" fill="#1d4ed8"/><rect x="-6" y="-65" width="12" height="28" rx="3" fill="#38bdf8"/></g>
+      <rect x="242" y="235" width="156" height="72" rx="10" fill="#1e3a8a"/>
+      <text x="320" y="268" font-family="Arial,sans-serif" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">HOOK BALL PEN</text>
+      <text x="320" y="290" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#fde047" text-anchor="middle">50 PCS COUNTER JAR</text>
+    </g>
+  <rect x="28" y="24" rx="14" ry="14" width="175" height="30" fill="#0284c7" opacity="0.92"/>
+  <text x="115" y="44" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">50 PCS PEN JAR</text>
+</svg>

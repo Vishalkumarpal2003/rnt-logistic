@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="408" rx="190" ry="22" fill="#0f172a" opacity="0.08"/>
+  
+    <g filter="url(#sh)">
+      <rect x="205" y="75" width="235" height="315" rx="10" fill="#a16207"/>
+      <rect x="218" y="82" width="215" height="301" rx="6" fill="#ca8a04" opacity="0.35"/>
+      <rect x="205" y="75" width="26" height="315" rx="4" fill="#166534"/>
+      <rect x="255" y="140" width="160" height="100" rx="8" fill="#ecfdf5"/>
+      <text x="335" y="180" font-family="Arial,sans-serif" font-size="16" font-weight="800" fill="#166534" text-anchor="middle">GREEN IMPRESSION</text>
+      <text x="335" y="206" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#854d0e" text-anchor="middle">100% RECYCLED • 192P</text>
+    </g>
+  <rect x="28" y="24" rx="14" ry="14" width="175" height="30" fill="#166534" opacity="0.92"/>
+  <text x="115" y="44" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">ECO RECYCLED</text>
+</svg>

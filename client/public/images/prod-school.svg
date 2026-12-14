@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="16" fill="#FFF7ED"/>
+  <rect x="75" y="62" width="250" height="196" rx="16" fill="#EA580C"/>
+  <rect x="95" y="82" width="210" height="156" rx="10" fill="#FFFFFF"/>
+  <text x="200" y="136" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="18" fill="#C2410C">SCHOOL BUNDLE KIT</text>
+  <text x="200" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#475569">6 Notebooks + Geometry + Pens</text>
+  <rect x="135" y="184" width="130" height="30" rx="6" fill="#2563EB"/>
+  <text x="200" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="11" fill="#FFFFFF">INSTITUTIONAL PACK</text>
+</svg>

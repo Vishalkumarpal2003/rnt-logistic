@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#dcfce7"/>
+    </linearGradient>
+    <filter id="sh" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <ellipse cx="320" cy="408" rx="190" ry="22" fill="#0f172a" opacity="0.08"/>
+  
+    <g filter="url(#sh)">
+      <rect x="135" y="110" width="370" height="250" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+      <rect x="135" y="110" width="370" height="28" rx="6" fill="#0284c7"/>
+      <circle cx="162" cy="112" r="5" fill="#334155"/><path d="M162 96 V120" stroke="#64748b" stroke-width="3" stroke-linecap="round"/><circle cx="186" cy="112" r="5" fill="#334155"/><path d="M186 96 V120" stroke="#64748b" stroke-width="3" stroke-linecap="round"/><circle cx="210" cy="112" r="5" fill="#334155"/><path d="M210 96 V120" stroke="#64748b" stroke-width="3" stroke-linecap="round"/><circle cx="234" cy="112" r="5" fill="#334155"/><path d="M234 96 V120" stroke="#64748b" stroke-width="3" stroke-linecap="round"/><circle cx="258" cy="112" r="5" fill="#334155"/><path d="M258 96 V120" stroke="#64748b" stroke-width="3" stroke-linecap="round"/><circle cx="282" cy="112" r="5" fill="#334155"/><path d="M282 96 V120" stroke="#64748b" stroke-width="3" stroke-linecap="round"/><circle cx="306" cy="112" r="5" fill="#334155"/><path d="M306 96 V120" stroke="#64748b" stroke-width="3" stroke-linecap="round"/><circle cx="330" cy="112" r="5" fill="#334155"/><path d="M330 96 V120" stroke="#64748b" stroke-width="3" stroke-linecap="round"/><circle cx="354" cy="112" r="5" fill="#334155"/><path d="M354 96 V120" stroke="#64748b" stroke-width="3" stroke-linecap="round"/><circle cx="378" cy="112" r="5" fill="#334155"/><path d="M378 96 V120" stroke="#64748b" stroke-width="3" stroke-linecap="round"/><circle cx="402" cy="112" r="5" fill="#334155"/><path d="M402 96 V120" stroke="#64748b" stroke-width="3" stroke-linecap="round"/><circle cx="426" cy="112" r="5" fill="#334155"/><path d="M426 96 V120" stroke="#64748b" stroke-width="3" stroke-linecap="round"/><circle cx="450" cy="112" r="5" fill="#334155"/><path d="M450 96 V120" stroke="#64748b" stroke-width="3" stroke-linecap="round"/><circle cx="474" cy="112" r="5" fill="#334155"/><path d="M474 96 V120" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+      <text x="320" y="215" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#0f172a" text-anchor="middle">DRAWING BOOK</text>
+      <text x="320" y="242" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#0284c7" text-anchor="middle">120 GSM CARTRIDGE • 40 PAGES</text>
+      <circle cx="240" cy="305" r="18" fill="#ef4444"/><circle cx="295" cy="305" r="18" fill="#f59e0b"/>
+      <circle cx="350" cy="305" r="18" fill="#10b981"/><circle cx="405" cy="305" r="18" fill="#3b82f6"/>
+    </g>
+  <rect x="28" y="24" rx="14" ry="14" width="175" height="30" fill="#0369a1" opacity="0.92"/>
+  <text x="115" y="44" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">SKETCH & DRAWING</text>
+</svg>
